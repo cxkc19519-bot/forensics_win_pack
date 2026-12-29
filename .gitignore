@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.bak*
+*.before-*
+._*
+*.zip
+/.workbuddy-ai/
+/backups/
+/results/
+/offline_agent/_backup*/
+/offline_agent/_reset_archive/
+/offline_agent/logs/
+/offline_agent/runs/
